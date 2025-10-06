@@ -1,0 +1,8 @@
+__pycache__
+docker-compose.yaml
+*.pyc
+model_final.pth
+.vscode
+data_update.py
+.env
+vision_models/blur.pt
