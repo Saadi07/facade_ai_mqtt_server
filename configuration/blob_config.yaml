@@ -1,2 +1,0 @@
-azure_storage_connectionstring: "DefaultEndpointsProtocol=https;AccountName=facadeai;AccountKey=uRtzgeOC0H/mWT80wgm+8MvDxOGGGs42g1okDj/cc7xxpMNPnSTAMDRA/cKn3p2ejdSPP+Q1B71q+AStxAn2cw==;EndpointSuffix=core.windows.net"
-detection-images_container_name: "detection-images"

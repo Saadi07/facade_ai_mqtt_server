@@ -6,3 +6,4 @@ model_final.pth
 data_update.py
 .env
 vision_models/blur.pt
+blob_config.yaml
